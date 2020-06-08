@@ -3,3 +3,6 @@
 
 ## Link to Miro:
 * https://miro.com/welcomeonboard/ICzAJeKWzownEJlps2R1egzyz9LNcgacpkXr8GqgYBnJOOLP6JhafLGtU21E7mQA
+
+## Link to Trello:
+* https://trello.com/invite/b/3ToEsMtu/8056c42f75fbbf1d16f3c9d97250b2ea/acebook-code-dynasty
