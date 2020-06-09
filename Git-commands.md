@@ -8,3 +8,4 @@
 * `git branch --merged` shows us which branches are merged. 
 * `git branch -d <branch name>` delete named branch (only allow if merged, if not merged you can delete with -D but not recommended).
 * `git merge <branch name>` 3 day merge into a new commit. Will say 'merge made by the recursive strategy'. 
+* `git merge --abort` abort the merge
