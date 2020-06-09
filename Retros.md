@@ -1,5 +1,3 @@
-Retros held every 2 weeks
+# Retros held every 2 days
 
-1. What worked well?
-2. What could we improve?
-3. What will we commit to doing in the next sprint? (Take note of actions)
+![](https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/2017-03/SprintRetro.png)
