@@ -6,3 +6,6 @@
 
 ## Link to Trello:
 * https://trello.com/invite/b/3ToEsMtu/8056c42f75fbbf1d16f3c9d97250b2ea/acebook-code-dynasty
+
+## Link to Node.js tutorial:
+* https://www.youtube.com/watch?v=TlB_eWDSMt4
