@@ -9,3 +9,6 @@
 
 ## Link to Node.js tutorial:
 * https://www.youtube.com/watch?v=TlB_eWDSMt4
+
+## Link to connecting heroku and mongo tutorial:
+* https://www.youtube.com/watch?v=N42pkl-aIIQ
