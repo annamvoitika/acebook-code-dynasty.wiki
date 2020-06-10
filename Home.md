@@ -5,10 +5,13 @@
 * https://miro.com/welcomeonboard/ICzAJeKWzownEJlps2R1egzyz9LNcgacpkXr8GqgYBnJOOLP6JhafLGtU21E7mQA
 
 ## Link to Trello:
-* https://trello.com/invite/b/3ToEsMtu/8056c42f75fbbf1d16f3c9d97250b2ea/acebook-code-dynasty
+*https://trello.com/invite/b/3ToEsMtu/8056c42f75fbbf1d16f3c9d97250b2ea/acebook-code-dynasty
 
 ## Link to Node.js tutorial:
 * https://www.youtube.com/watch?v=TlB_eWDSMt4
 
-## Link to connecting heroku and mongo tutorial:
-* https://www.youtube.com/watch?v=N42pkl-aIIQ
+## Link to mongbo DB article:
+* https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/
+
+## W3 schools node.js:
+* https://www.w3schools.com/nodejs/nodejs_mysql_create_db.asp
