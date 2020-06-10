@@ -9,7 +9,7 @@
 
 ## Link to Node.js tutorials:
 * https://www.youtube.com/watch?v=TlB_eWDSMt4
-https://www.youtube.com/watch?v=U8XF6AFGqlc
+* https://www.youtube.com/watch?v=U8XF6AFGqlc
 
 ## Link to mongbo DB article:
 * https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/
