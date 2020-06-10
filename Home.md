@@ -7,11 +7,15 @@
 ## Link to Trello:
 * https://trello.com/invite/b/3ToEsMtu/8056c42f75fbbf1d16f3c9d97250b2ea/acebook-code-dynasty
 
-## Link to Node.js tutorial:
+## Link to Node.js tutorials:
 * https://www.youtube.com/watch?v=TlB_eWDSMt4
+https://www.youtube.com/watch?v=U8XF6AFGqlc
 
 ## Link to mongbo DB article:
 * https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/
 
 ## W3 schools node.js:
 * https://www.w3schools.com/nodejs/nodejs_mysql_create_db.asp
+
+## Fizzbuzz Node example:
+* https://github.com/giorgiosironi/fizzbuzz-nodejs/blob/master/package.json
