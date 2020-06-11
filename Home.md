@@ -18,5 +18,8 @@
 ## W3 schools node.js:
 * https://www.w3schools.com/nodejs/nodejs_mysql_create_db.asp
 
+## Node express tutorial:
+* https://auth0.com/blog/create-a-simple-and-stylish-node-express-app/
+
 ## Fizzbuzz Node example:
 * https://github.com/giorgiosironi/fizzbuzz-nodejs/blob/master/package.json
