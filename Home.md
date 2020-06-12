@@ -21,5 +21,8 @@
 ## Node express tutorial:
 * https://auth0.com/blog/create-a-simple-and-stylish-node-express-app/
 
+## Handlebars tutorial:
+* https://hackersandslackers.com/handlebars-templates-expressjs/
+
 ## Fizzbuzz Node example:
 * https://github.com/giorgiosironi/fizzbuzz-nodejs/blob/master/package.json
