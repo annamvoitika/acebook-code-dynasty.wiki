@@ -1,7 +1,8 @@
 ### - Posts table (Comments and likes):
 'Comments' is an array. Each time a comment is made a hash is added to the array with the comment as a string and user name.
 
-Eg
+Eg:
+
 comments: [
 
 {Comment: 'Be nice even if no one sees you being nice', user: 'Kabir Qazi'},
