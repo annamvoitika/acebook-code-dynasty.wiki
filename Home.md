@@ -24,6 +24,7 @@
 ## Handlebars tutorial:
 * https://hackersandslackers.com/handlebars-templates-expressjs/
 * https://www.youtube.com/watch?v=h3sAJXpCOdo
+* https://github.com/express-handlebars/express-handlebars/tree/master/examples/advanced/views/layouts
 
 ## Fizzbuzz Node example:
 * https://github.com/giorgiosironi/fizzbuzz-nodejs/blob/master/package.json
