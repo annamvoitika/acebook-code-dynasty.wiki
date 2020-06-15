@@ -25,6 +25,7 @@
 * https://hackersandslackers.com/handlebars-templates-expressjs/
 * https://www.youtube.com/watch?v=h3sAJXpCOdo
 * https://github.com/express-handlebars/express-handlebars/tree/master/examples/advanced/views/layouts
+* https://subscription.packtpub.com/book/web_development/9781783282654/1/ch01lvl1sec06/top-6-features-you-need-to-know-about
 
 ## Fizzbuzz Node example:
 * https://github.com/giorgiosironi/fizzbuzz-nodejs/blob/master/package.json
