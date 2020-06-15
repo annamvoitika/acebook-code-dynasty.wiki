@@ -23,6 +23,7 @@
 
 ## Handlebars tutorial:
 * https://hackersandslackers.com/handlebars-templates-expressjs/
+* https://www.youtube.com/watch?v=h3sAJXpCOdo
 
 ## Fizzbuzz Node example:
 * https://github.com/giorgiosironi/fizzbuzz-nodejs/blob/master/package.json
