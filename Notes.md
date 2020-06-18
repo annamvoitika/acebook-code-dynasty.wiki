@@ -13,8 +13,8 @@ Comment: 'Outer beauty is a gift. Inner beauty is an accomplishment.', user: 'Ja
 
  }].
 
+'Likes' is an int. When someone like the count goes up and if they hit the like button again the count goes down.
+
+
 ### - User Authentication:
 https://www.youtube.com/watch?v=-RCnNyD0L-s
-
-
-'Likes' is an int. When someone like the count goes up and if they hit the like button again the count goes down.
