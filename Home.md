@@ -17,6 +17,7 @@
 
 ## Upload photos to Mongodb (using Grid):
 * https://www.youtube.com/watch?v=3f5Q9wDePzY
+* https://github.com/bradtraversy/mongo_file_uploads/blob/master/views/index.ejs
 
 ## W3 schools node.js:
 * https://www.w3schools.com/nodejs/nodejs_mysql_create_db.asp
